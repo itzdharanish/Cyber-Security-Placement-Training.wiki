@@ -1,6 +1,6 @@
-                                                                          DAY 2
+                                                                        #   DAY 2
 
-                                                                Burpsuite Bruteforcing
+                                                              ##   Burpsuite Bruteforcing
 
 
  • Burp Suite is a tool used for capturing and manipulating the HTTP traffic between a
